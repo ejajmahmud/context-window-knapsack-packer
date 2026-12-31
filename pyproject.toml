@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-window-knapsack-packer"
+version = "0.1.0"
+description = "Solves bounded 0/1 priority-knapsack packing of heterogeneous context artifacts with dependency pinning, category quotas, and overflow diagnostics"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+context-window-knapsack-packer = "context_window_knapsack_packer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["context_window_knapsack_packer*"]
